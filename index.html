@@ -6,8 +6,6 @@
   <meta name="theme-color" content="#fcfaf7">
   <meta name="description" content="A CHI 2027 workshop on how embodied experience, care arrangements and technological agency shape sexuality and intimacy in disability care.">
   <title>Digital Intimacies, Sex Technologies, and Disability in Care — CHI 2027</title>
-  <link rel="icon" type="image/svg+xml"
-  href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Cpath%20d='M16%203v26M3%2016h26M7%207l18%2018M25%207L7%2025'%20fill='none'%20stroke='%23000000'%20stroke-width='2.5'%20stroke-linecap='round'/%3E%3C/svg%3E">
   <style>
     :root{--paper:#fcfaf7;--ink:#211e22;--muted:#5b5855;--line:#dedad5;--wash:#f2efeb;--nav:4.25rem;--serif:Georgia,"Bitstream Charter","Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
     *,*::before,*::after{box-sizing:border-box}
@@ -419,6 +417,59 @@
       .rabbit, .air, .pulse { --tag-top: -.35rem; }
     }
 
+    @media (max-width: 40rem) {
+      .hero-stage {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        row-gap: .6rem;
+        padding-block: .5rem 1.1rem;
+      }
+      .hero-copy { display: contents; }
+      .hero-copy > * { position: relative; z-index: 1; text-align: center; }
+      .hero-copy .eyebrow { grid-area: 2 / 1 / 3 / -1; }
+      .hero h1 {
+        grid-area: 3 / 1 / 4 / -1;
+        width: 100%;
+        margin: 0;
+        font-size: clamp(2rem, 10.35vw, 3.7rem);
+        line-height: .99;
+      }
+      .hero-copy .lede {
+        grid-area: 4 / 3 / 5 / 11;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: .35rem .25rem;
+        font-size: clamp(.875rem, 3.6vw, 1.05rem);
+      }
+      .objects .air {
+        grid-area: 1 / 1 / 2 / 5;
+        align-self: start;
+        margin-top: 0;
+      }
+      .objects .sleeve {
+        grid-area: 1 / 9 / 2 / -1;
+        margin-top: .55rem;
+      }
+      .objects .rabbit {
+        grid-area: 4 / 1 / 5 / 3;
+        margin-top: 0;
+      }
+      .objects .glass {
+        grid-area: 4 / 11 / 5 / -1;
+        margin-block: .9rem 0;
+      }
+      .objects .pulse {
+        grid-area: 5 / 1 / 6 / 5;
+        transform: translate(-.25rem, -.4rem) rotate(calc(var(--tilt) * .55));
+      }
+      .objects .cuffs { grid-area: 5 / 5 / 6 / 9; align-self: center; }
+      .objects .robot {
+        grid-area: 5 / 9 / 6 / -1;
+        --mobile-height: clamp(5.4rem, 29vw, 10rem);
+        --tag-left: -.25rem;
+      }
+    }
+
     @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
       .objects .device { pointer-events: auto; }
       .objects .device:hover img { animation: illustration-vibrate .46s ease-in-out infinite; }
@@ -613,9 +664,6 @@
       <div>
         <h3 id="participate-title">Bring a case, a provocation, or a different way to tell the story.</h3>
         <a class="workshop-button" id="participation-link" href="#submission-requirements">Call for participation</a>
-        <p style="margin: 0.5rem 0 0; color: var(--muted, #5b5855); font-size: 0.875rem;">
-  We’re preparing the call for participation. Stay tuned.
-</p>
       </div>
       <div class="participation-options">
         <details open>
